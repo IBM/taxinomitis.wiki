@@ -1,4 +1,4 @@
-I would love for Machine Learning for Kids to be more useful to students who read languages other than English. 
+I would love for Machine Learning for Kids to be more useful to students whose first language isn't English. 
 
 **Can you help with this?**
 
