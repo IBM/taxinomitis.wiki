@@ -1,0 +1,12 @@
+I would love for Machine Learning for Kids to be more useful to students who read languages other than English. 
+
+**Can you help with this?**
+
+The text used throughout the site can be found in [en.json](https://github.com/IBM/taxinomitis/blob/master/public/languages/en.json). 
+
+If you would be willing to translate this, or even just some of it, to any other languages, I would be very grateful. Please send me a pull request or just an email with the translations. 
+
+Thank you so much. 
+
+Dale
+
