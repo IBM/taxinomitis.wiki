@@ -10,3 +10,8 @@ Thank you so much.
 
 Dale
 
+
+***
+
+
+PS - Thanks to [gabrielcbe](https://github.com/gabrielcbe) for providing the [Brazilian Portuguese](https://github.com/IBM/taxinomitis/blob/master/public/languages/pt-br.json) translation
