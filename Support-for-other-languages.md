@@ -14,4 +14,6 @@ Dale
 ***
 
 
-PS - Thanks to [gabrielcbe](https://github.com/gabrielcbe) for providing the [Brazilian Portuguese](https://github.com/IBM/taxinomitis/blob/master/public/languages/pt-br.json) translation
+PS - 
+Thanks to [gabrielcbe](https://github.com/gabrielcbe) for providing the [Brazilian Portuguese](https://github.com/IBM/taxinomitis/blob/master/public/languages/pt-br.json) translation
+Thanks to Youngho Lee for providing the [Korean](https://github.com/IBM/taxinomitis/blob/master/public/languages/ko.json) translation
