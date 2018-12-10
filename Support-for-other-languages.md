@@ -21,6 +21,7 @@ PS -
 Thanks to [gabrielcbe](https://github.com/gabrielcbe) for providing the [Brazilian Portuguese](https://github.com/IBM/taxinomitis/blob/master/public/languages/pt-br.json) translation  
 Thanks to [Jaapin](https://github.com/Jaapin) for providing the [Chinese](https://github.com/IBM/taxinomitis/blob/master/public/languages/zh-cn.json) translation  
 Thanks to [yhlee1627](https://github.com/yhlee1627) for providing the [Korean](https://github.com/IBM/taxinomitis/blob/master/public/languages/ko.json) translation  
+Thanks to [marianogoldman](https://github.com/marianogoldman) for providing the [Spanish](https://github.com/IBM/taxinomitis/blob/master/public/languages/es.json) translation  
 Thanks to the [Intl. WeLoveU Foundation](https://www.weloveufoundation.org/) for providing the [Swedish](https://github.com/IBM/taxinomitis/blob/master/public/languages/sv-se.json) translation   
 Thanks to Ali Ozkan for provising the [Turkish](https://github.com/IBM/taxinomitis/blob/master/public/languages/tr.json) translation   
 
