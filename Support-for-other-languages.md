@@ -24,5 +24,5 @@ Thanks to [yhlee1627](https://github.com/yhlee1627) for providing the [Korean](h
 Thanks to [dprabhath](https://github.com/dprabhath) for providing the [Sinhalese](https://github.com/IBM/taxinomitis/blob/master/public/languages/si-lk.json) translation  
 Thanks to [marianogoldman](https://github.com/marianogoldman) for providing the [Spanish](https://github.com/IBM/taxinomitis/blob/master/public/languages/es.json) translation  
 Thanks to the [Intl. WeLoveU Foundation](https://www.weloveufoundation.org/) for providing the [Swedish](https://github.com/IBM/taxinomitis/blob/master/public/languages/sv-se.json) translation   
-Thanks to Ali Ozkan for provising the [Turkish](https://github.com/IBM/taxinomitis/blob/master/public/languages/tr.json) translation   
+Thanks to Ali Ozkan for providing the [Turkish](https://github.com/IBM/taxinomitis/blob/master/public/languages/tr.json) translation   
 
