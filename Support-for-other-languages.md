@@ -4,6 +4,8 @@ I would love for Machine Learning for Kids to be more useful to students whose f
 
 The text used throughout the site can be found in [en.json](https://github.com/IBM/taxinomitis/blob/master/public/languages/en.json). 
 
+Or you can find it on [Transifex](https://www.transifex.com/machine-learning-for-kids/machine-learning-for-kids/).
+
 If you would be willing to translate this, or even just some of it, to any other languages, I would be very grateful.  
 If you can see any mistakes in the existing translations, or anything that's missing, that would be useful, too.  
 
