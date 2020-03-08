@@ -6,7 +6,9 @@ The text used throughout the site can be found in [en.json](https://github.com/I
 
 Or you can find it on [Transifex](https://www.transifex.com/machine-learning-for-kids/machine-learning-for-kids/).
 
-If you would be willing to translate this, or even just some of it, to any other languages, I would be very grateful.  
+Or if you'd like to translate any of the project worksheets, you can find them in Microsoft Word document format in [taxinomitis-docs](https://github.com/IBM/taxinomitis-docs/tree/master/project-worksheets/msword).
+
+If you would be willing to translate even just a little of these, to any other languages, I would be very grateful.  
 If you can see any mistakes in the existing translations, or anything that's missing, that would be useful, too.  
 
 Please send me a pull request or just an email with the translations. 
