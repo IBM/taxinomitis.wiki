@@ -2,16 +2,19 @@ I would love for Machine Learning for Kids to be more useful to students whose f
 
 **Can you help with this?**
 
-The text used throughout the site can be found in [en.json](https://github.com/IBM/taxinomitis/blob/master/public/languages/en.json). 
+The text used throughout the website can be found in [en.json](https://github.com/IBM/taxinomitis/blob/master/public/languages/en.json) if you're happy editing JSON files. 
 
-Or you can find it on [Transifex](https://www.transifex.com/machine-learning-for-kids/machine-learning-for-kids/).
+Or you can find it on [Transifex](https://www.transifex.com/machine-learning-for-kids/machine-learning-for-kids/) if you'd prefer a web interface to translate in.
 
-Or if you'd like to translate any of the project worksheets, you can find them in Microsoft Word document format in [taxinomitis-docs](https://github.com/IBM/taxinomitis-docs/tree/master/project-worksheets/msword).
+If you'd like to translate any of the project worksheets instead, you can find them in Microsoft Word document format in [taxinomitis-docs](https://github.com/IBM/taxinomitis-docs/tree/master/project-worksheets/msword).
 
-If you would be willing to translate even just a little of these, to any other languages, I would be very grateful.  
-If you can see any mistakes in the existing translations, or anything that's missing, that would be useful, too.  
+If you would be willing to translate even just a little of these, to any other languages, I would be very grateful.
+  
+And if you can see any mistakes in the existing translations, or anything that's missing, that would be useful, too.  
 
-Please send me a pull request or just an email with the translations. 
+Please send me a pull request or just an email with the translations. Or submit them via Transifex. 
+
+If I can help at all, please let me know.
 
 Thank you so much. 
 
