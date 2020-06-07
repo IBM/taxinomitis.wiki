@@ -25,6 +25,7 @@ Dale
 
 
 PS -   
+Thanks to [Fadia mohammed Albakri](https://twitter.com/fadiaalbakri94) and [Reem Khamies AlYahyai](https://twitter.com/ireema_a) from Data Academy for providing the [Arabic](https://github.com/IBM/taxinomitis/blob/master/public/languages/ar.json) translation  
 Thanks to [gabrielcbe](https://github.com/gabrielcbe) for providing the [Brazilian Portuguese](https://github.com/IBM/taxinomitis/blob/master/public/languages/pt-br.json) translation  
 Thanks to [Jaapin](https://github.com/Jaapin) for providing the [Chinese](https://github.com/IBM/taxinomitis/blob/master/public/languages/zh-cn.json) translation  
 Thanks to [Céline Cuypers](http://www.codigoplus.be/) for providing the [Dutch](https://github.com/IBM/taxinomitis/blob/master/public/languages/nl-be.json) translation  
