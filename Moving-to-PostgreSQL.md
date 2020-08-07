@@ -6,7 +6,7 @@ The database host are offering PostgreSQL as an alternative, so I will be moving
 
 I will need to put the site into a read-only mode while I perform the migration (exporting the data from MySQL, creating a new PostgreSQL database to hold it, importing the data into it). 
 
-I plan to start doing this on Sunday 9th August at 1pm (UK time). It may take several hours, as there is a large amount of data that I need to move. 
+I plan to start doing this on Saturday 8th August at 1pm (UK time). It may take several hours, as there is a large amount of data that I need to move. 
 
 [Pretrained models](https://machinelearningforkids.co.uk/pretrained) will still be usable during this time, but custom projects will not be accessible until the migration is complete.
 
