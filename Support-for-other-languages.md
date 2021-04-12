@@ -38,4 +38,5 @@ Thanks to [dprabhath](https://github.com/dprabhath) for providing the [Sinhalese
 Thanks to [marianogoldman](https://github.com/marianogoldman) and [PalomaRS](https://github.com/PalomaRS) for providing the [Spanish](https://github.com/IBM/taxinomitis/blob/master/public/languages/es.json) translation  
 Thanks to the [Intl. WeLoveU Foundation](https://www.weloveufoundation.org/) for providing the [Swedish](https://github.com/IBM/taxinomitis/blob/master/public/languages/sv-se.json) translation   
 Thanks to Ali Ozkan for providing the [Turkish](https://github.com/IBM/taxinomitis/blob/master/public/languages/tr.json) translation   
-Thanks to Luke Clement for providing the [Welsh](https://github.com/IBM/taxinomitis/blob/master/public/languages/cy.json) translation 
+Thanks to Luke Clement for providing the [Welsh](https://github.com/IBM/taxinomitis/blob/master/public/languages/cy.json) translation  
+Thanks to [dancursinfo](https://github.com/dancursinfo) for providing the [Romanian](https://github.com/IBM/taxinomitis/blob/master/public/languages/ro.json) translation
