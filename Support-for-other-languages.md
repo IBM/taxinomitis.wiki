@@ -29,7 +29,7 @@ Thanks to [Fadia mohammed Albakri](https://twitter.com/fadiaalbakri94) and [Reem
 Thanks to [gabrielcbe](https://github.com/gabrielcbe) for providing the [Brazilian Portuguese](https://github.com/IBM/taxinomitis/blob/master/mlforkids-api/public/languages/pt-br.json) translation  
 Thanks to [Jaapin](https://github.com/Jaapin) for providing the [Chinese](https://github.com/IBM/taxinomitis/blob/master/mlforkids-api/public/languages/zh-cn.json) translation  
 Thanks to [Céline Cuypers](http://www.codigoplus.be/) for providing the [Dutch](https://github.com/IBM/taxinomitis/blob/master/mlforkids-api/public/languages/nl-be.json) translation  
-Thanks to [Rahmatollah Faridi](https://github.com/rahmatfaridi) for providing the [Farsi](https://github.com/IBM/taxinomitis/blob/master/mlforkids-api/public/languages/fa.json) translation
+Thanks to [Rahmatollah Faridi](https://github.com/rahmatfaridi) for providing the [Farsi](https://github.com/IBM/taxinomitis/blob/master/mlforkids-api/public/languages/fa.json) translation  
 Thanks to [fbocquet](https://github.com/fbocquet) for providing the [French](https://github.com/IBM/taxinomitis/blob/master/mlforkids-api/public/languages/fr.json) translation  
 Thanks to [TonyYa4AI](https://github.com/TonyYa4AI) for providing the [German](https://github.com/IBM/taxinomitis/blob/master/mlforkids-api/public/languages/de.json) translation  
 Thanks to [elpidalg](https://www.transifex.com/user/profile/elpidalg/) for providing the [Greek](https://github.com/IBM/taxinomitis/blob/master/mlforkids-api/public/languages/el.json) translation  
